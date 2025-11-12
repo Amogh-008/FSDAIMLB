@@ -1,0 +1,41 @@
+/* src/component/Student.css */
+
+.student-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  background-color: #7082a8;
+}
+
+.student-card {
+  background-color: #d43e3e;
+  padding: 30px 40px;
+  border-radius: 12px;
+  border: #8c1470   2px solid;
+  text-align: left;
+  max-width: 400px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.student-card h1 {
+  text-align: center;
+  color: #4a148c;
+  margin-bottom: 20px;
+}
+
+.student-card p {
+  font-size: 18px;
+  margin: 8px 0;
+  color: #333;
+}
+
+.student-card strong {
+  color: #111;
+}
